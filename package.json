@@ -703,7 +703,7 @@
         "@vscode/codicons": "^0.0.45",
         "fast-xml-parser": "^5.12.1",
         "he": "^2.0.0",
-        "sax": "^1.4.4",
+        "sax": "^2.0.0",
         "ssh2": ">=1.16.0",
         "xml-formatter": "^3.7.1"
     },
