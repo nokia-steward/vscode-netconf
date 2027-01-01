@@ -701,11 +701,11 @@
     },
     "dependencies": {
         "@vscode/codicons": "^0.0.45",
-        "fast-xml-parser": "^5.12.1",
+        "fast-xml-parser": "^5.12.2",
         "he": "^2.0.0",
         "sax": "^1.4.4",
         "ssh2": ">=1.16.0",
-        "xml-formatter": "^3.7.1"
+        "xml-formatter": "^3.8.1"
     },
     "overrides": {
         "@vscode/vsce": {
